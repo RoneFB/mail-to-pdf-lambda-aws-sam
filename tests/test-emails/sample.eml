@@ -1,0 +1,40 @@
+From: Sender <sender@example.com>
+To: Recipient <recipient@example.com>
+Cc: CCed <cced@example.com>
+Subject: Test Email for PDF Conversion
+Date: Tue, 16 Jun 2026 20:00:00 -0300
+Content-Type: multipart/related; boundary="boundary-12345"
+
+--boundary-12345
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 7bit
+
+<html>
+  <body>
+    <h1 style="color: #4f46e5;">Olá, Mundo!</h1>
+    <p>Este é um e-mail de teste para a conversão de .eml para .pdf.</p>
+    <p>Preserva imagens e formatação:</p>
+    <table border="1" cellpadding="5" style="border-collapse: collapse; border-color: #ddd;">
+      <tr style="background-color: #f3f4f6;">
+        <th>Item</th>
+        <th>Valor</th>
+      </tr>
+      <tr>
+        <td>Conversor</td>
+        <td>AWS Lambda</td>
+      </tr>
+    </table>
+    <p>Imagem embutida:</p>
+    <img src="cid:inline-logo" alt="Logo inline" />
+  </body>
+</html>
+
+--boundary-12345
+Content-Type: image/png; name="logo.png"
+Content-Transfer-Encoding: base64
+Content-ID: <inline-logo>
+Content-Disposition: inline; filename="logo.png"
+
+iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAALEwAACxMBAJqcGAAAAElJREFUGFdj/M/AwIAEzEAlDCDADmSygFjIYoJqIKrQ+j8DAxP+KLDicFUDTjXoYgimwBZDcDWmGEKqMU2CFoNLwjTBNGLVCMQAcvQeZ6VlIeYAAAAASUVORK5CYII=
+
+--boundary-12345--

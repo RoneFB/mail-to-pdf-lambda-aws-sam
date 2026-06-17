@@ -1,0 +1,25 @@
+{
+  "name": "eml-to-pdf-converter",
+  "version": "1.0.0",
+  "description": "AWS Lambda function to convert EML files to PDF using mailparser and Puppeteer",
+  "main": "dist/handlers/convert-email.js",
+  "scripts": {
+    "build": "tsc",
+    "test": "jest",
+    "test:watch": "jest --watch"
+  },
+  "dependencies": {
+    "@sparticuz/chromium": "^123.0.1",
+    "mailparser": "^3.7.1",
+    "pdf-lib": "^1.17.1",
+    "puppeteer-core": "^22.6.0"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.12",
+    "@types/mailparser": "^3.4.4",
+    "@types/node": "^20.11.24",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.1.2",
+    "typescript": "^5.3.3"
+  }
+}

@@ -1,0 +1,26 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Transform: AWS::Serverless-2016-10-31
+Description: >
+  eml-to-pdf-converter
+
+  SAM Template for EML to PDF converter Lambda function.
+
+Globals:
+  Function:
+    Timeout: 60
+    MemorySize: 2048
+
+Resources:
+  EmailToPdfFunction:
+    Type: AWS::Serverless::Function
+    Properties:
+      PackageType: Image
+      Architectures:
+        - x86_64
+      ImageConfig:
+        Command:
+          - "dist/handlers/convert-email.handler"
+    Metadata:
+      Dockerfile: Dockerfile
+      DockerContext: .
+      DockerTag: node20-eml-pdf
